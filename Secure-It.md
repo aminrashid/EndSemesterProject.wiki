@@ -1,6 +1,8 @@
 **Title: Secure It**
 
-**Submitted by**: Amin Ur Rashid      (111697)
+**Group Members**: Amin Ur Rashid      
+                   Mubashir Khan
+                   Rohma Shakeel
 
 **Introduction**:
 Criminal activities take place in most parts of the world and they put many people’s lives in danger. In Pakistan, Many areas are deemed unsafe as they have a high criminal activity rate but not many people of the society are aware of that. People need to be provided with information related to their neighborhood and/or society to know whether or not they are safe from any kind of harm.
