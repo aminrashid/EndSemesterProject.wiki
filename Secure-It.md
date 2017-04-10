@@ -1,7 +1,7 @@
 **Title: Secure It**
 
 **Group Members**: Amin Ur Rashid      
-                   Mubashir Khan
+                   Mubashir Khan    
                    Rohma Shakeel
 
 **Introduction**:
